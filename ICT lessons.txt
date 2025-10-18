@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ICT Lessons</title>
+<style>
+body {font-family: Arial, sans-serif;background:lightblue;color:black;text-align:center;margin:0;}
+header {background: navy;color: white;padding:15px;}
+nav a {color:white;margin:0 10px;padding:5px 10px;text-decoration:none;}
+nav a:hover {background:white;color:navy;}
+section {padding:30px;}
+h2 {color:darkblue;}
+.btn {background:red;color:white;padding:10px 20px;border-radius:20px;text-decoration:none;}
+.btn:hover {background:pink;color:red;}
+
+/* Dropdown menu */
+.dropdown {margin-top:20px;display:inline-block;}
+.dropbtn {background:navy;color:white;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;}
+.dropbtn:hover {background:white;color:navy;}
+.dropdown-content {display:none;position:absolute;background:white;min-width:250px;box-shadow:0 5px 10px rgba(0,0,0,0.3);}
+.dropdown-content a {display:block;color:navy;padding:10px;text-decoration:none;}
+.dropdown-content a:hover {background:lightblue;}
+.dropdown:hover .dropdown-content {display:block;}
+
+/* Lesson box */
+.lesson {display:none;background:white;padding:20px;border-radius:15px;margin:20px auto;width:70%;box-shadow:0 0 10px rgba(0,0,0,0.2);}
+</style>
+
+<script>
+function showLesson(id){
+  var lessons=document.getElementsByClassName("lesson");
+  for(var i=0;i<lessons.length;i++){lessons[i].style.display="none";}
+  document.getElementById(id).style.display="block";
+}
+</script>
+</head>
+
+<body>
+<header>
+<h1>My E-Portfolio</h1>
+<nav>
+<a href="aboutme.html">About Me</a>
+<a href="ICT lessons.html">ICT</a>
+<a href="AP lessons.html">AP</a>
+<a href="Events.html">Events</a>
+</nav>
+</header>
+
+<section>
+<h2>ICT Lessons</h2>
+<p>Welcome to my ICT page! Here, I’ll share what I’ve learned about technology, web design, and coding during the second quarter.</p>
+<p>From basic HTML structure to styling with CSS, this subject helped me understand how websites come to life!</p>
+
+<div class="dropdown">
+<button class="dropbtn">Select a Lesson</button>
+<div class="dropdown-content">
+<a href="#" onclick="showLesson('lesson1')">Lesson 1: Cascading Style Sheets</a>
+<a href="#" onclick="showLesson('lesson2')">Lesson 2: Stylesheets and Its Parts</a>
+<a href="#" onclick="showLesson('lesson3')">Lesson 3: Display Properties</a>
+<a href="#" onclick="showLesson('lesson4')">Lesson 4: CSS Rules and Class Selectors</a>
+<a href="#" onclick="showLesson('lesson5')">Lesson 5: CSS Selectors</a>
+<a href="#" onclick="showLesson('lesson6')">Lesson 6: Setting Dimensions and Pseudo-Classes</a>
+</div>
+</div>
+
+<!-- LESSON CONTENT -->
+<div id="lesson1" class="lesson">
+<h3>Lesson 1: Cascading Style Sheets</h3>
+<p style="text-align:justify;" >Cascading Style Sheets or CSS for short, is how website developers control and manage how a webiste looks. It has three layers:
+<br>1.<b>Content Layer</b> - define and layout the text, images, animation, sound,video and everything you want to put in a web page with the use of tags is the underlying HTML code of that page. Just as a house's frame creates a strong foundation upon which
+ the rest of the house is built, a solid foundation of HTML creates a platform upon which a website can be created.
+<br>2.<b>Presentation Layer</b> - The layer where people will see the content on the webpage. It should be:
+<br>• ensure that text can be zoomed without making the site unusable
+<br>• ensure that the interactive elements of the site are easy
+to find
+<br>• ensure that images and foreground and background havenough contrast and are unambiguous to the colorblind
+<br>• give the site a consistent navigation
+<br>• aid the user through business processes
+<br>• separate content into easily understandable units
+<br>3.<b>Behavior Layer</b>-The behavior layer is where you have a real-time useinteraction with the web page. The interaction may be simple validation of input or filling out a form or even abig as web-based programs.
+<br>Behavior Layer needs to:
+<br>• ensure that all the functionality is available to the useregardless of input device
+<br>• make the user experience as easy as possible by cuttindown on options until they are necessary
+</p>
+</div>
+
+<div id="lesson2" class="lesson">
+<h3>Lesson 2: Stylesheets and Its Parts</h3>
+<p style="text-align:justify;" >
+<b>A style sheet suggests the browser to
+display a page in a particular way, how the
+pages should be displayed in the browser.</b>
+<br>
+<b>Three Kinds of CSS</b>
+<br><b>External Style Sheets</b>
+<br>• the most global of the three kinds of CSS because you
+<br>can apply the same one to an unlimited number of
+pages
+<br>• allows you to develop a consistent style across pages
+<br>• easily allow you to change the layout of your entire
+web site by simply changing the external style sheet
+and every page is instantly updated
+<br>• has a .css file extension
+<br><b>Embedded Style Sheets (Internal Style Sheets)</b>
+<br>• used for creating a document-wide style rule
+<br>• placed within an HTML document, between the
+<head> and </head>
+<br>• used when you have a page that you want to present
+in a different style from other pages
+<br>• embedded style sheets override external style sheets
+<br><b>Inline Style Sheets</b>
+<br>• used for isolated changes to a headline, paragraph,
+picture or other element
+<br>• stored directly in the style attributes of the HTML tags
+<br>• inline style sheets override external and embedded
+style sheets.</p>
+</div>
+
+<div id="lesson3" class="lesson">
+<h3>Lesson 3: Display Properties</h3>
+<p>Display properties control how elements appear, such as <b>block</b>, <b>inline</b>, or <b>none</b>. They help organize how content is laid out on a webpage.</p>
+<img src="Example(1)ICT Lesson3.jfif" alt="Example of display properties" style="width:60%;border-radius:10px;margin-top:10px;">
+<img src="Example(2)ICT Lesson3.jfif" alt="Example of display properties" style="width:60%;border-radius:10px;margin-top:10px;">
+<p>You can add more examples or screenshots here to show how different display values look.</p>
+</div>
+
+<div id="lesson4" class="lesson">
+<h3>Lesson 4: CSS Rules and Class Selectors</h3>
+<p>A CSS rule has a selector and a style declaration. Class selectors (written with a dot, like <code>.highlight</code>) let you style multiple elements with the same design.</p>
+<img src="Example(1)ICT Lesson4.jfif" alt="Example of a CSS class selector" style="width:60%;border-radius:10px;margin-top:10px;">
+<img src="Example(2)ICT lesson4.jfif" alt="Example of a CSS class selector" style="width:60%;border-radius:10px;margin-top:10px;">
+<p>This image could show how a class selector changes the color or layout of multiple elements at once.</p>
+</div>
+
+<div id="lesson5" class="lesson">
+<h3>Lesson 5: CSS Selectors</h3>
+<p>Selectors tell CSS which HTML elements to style. You can target elements by name, class, ID, or special states using pseudo-selectors.</p>
+<img src="Example(1)ICT Lesson5.jfif" alt="Visual explanation of CSS selectors" style="width:60%;border-radius:10px;margin-top:10px;">
+<img src="Example(2)ICT Lesson5.jfif" alt="Example of display properties" style="width:60%;border-radius:10px;margin-top:10px;">
+<p>You can use this section to show examples of different selector types, like element, class, and ID selectors.</p>
+</div>
+
+<div id="lesson6" class="lesson">
+<h3>Lesson 6: Setting Dimensions and Pseudo-Classes</h3>
+<p>Dimensions define the width and height of an element. Pseudo-classes like <code>:hover</code> apply styles when an element changes state (for example, when a user hovers their mouse).</p>
+<img src="Example(1)ICT Lesson6.jfif" alt="Example of dimensions and hover effect" style="width:60%;border-radius:10px;margin-top:10px;">
+<img src="Example(2)ICT Lesson6.jfif" alt="Example of display properties" style="width:60%;border-radius:10px;margin-top:10px;">
+<p>You can insert a screenshot or example showing how the box size or hover color changes.</p>
+</div>
+
+<a href="index.html" class="btn">Back to Home</a>
+</section>
+</body>
+</html>
+

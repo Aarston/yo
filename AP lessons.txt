@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AP Lessons</title>
+<style>
+body {font-family: Arial, sans-serif;background:lightblue;color:black;text-align:center;margin:0;}
+header {background: navy;color: white;padding:15px;}
+nav a {color:white;margin:0 10px;padding:5px 10px;text-decoration:none;}
+nav a:hover {background:white;color:navy;}
+section {padding:30px;}
+h2 {color:darkblue;}
+.btn {background:red;color:white;padding:10px 20px;border-radius:20px;text-decoration:none;}
+.btn:hover {background:pink;color:red;}
+
+/* Dropdown menu */
+.dropdown {margin-top:20px;display:inline-block;}
+.dropbtn {background:navy;color:white;padding:10px 20px;border:none;border-radius:10px;cursor:pointer;}
+.dropbtn:hover {background:white;color:navy;}
+.dropdown-content {display:none;position:absolute;background:white;min-width:280px;box-shadow:0 5px 10px rgba(0,0,0,0.3);}
+.dropdown-content a {display:block;color:navy;padding:10px;text-decoration:none;}
+.dropdown-content a:hover {background:lightblue;}
+.dropdown:hover .dropdown-content {display:block;}
+
+/* Lesson box */
+.lesson {display:none;background:white;padding:20px;border-radius:15px;margin:20px auto;width:70%;box-shadow:0 0 10px rgba(0,0,0,0.2);}
+</style>
+
+<script>
+function showLesson(id){
+  var lessons=document.getElementsByClassName("lesson");
+  for(var i=0;i<lessons.length;i++){lessons[i].style.display="none";}
+  document.getElementById(id).style.display="block";
+}
+</script>
+</head>
+
+<body>
+<header>
+<h1>My E-Portfolio</h1>
+<nav>
+<a href="aboutme.html">About Me</a>
+<a href="ICT lessons.html">ICT</a>
+<a href="AP lessons.html">AP</a>
+<a href="Events.html">Events</a>
+</nav>
+</header>
+
+<section>
+<h2>AP Lessons</h2>
+<p>In this section, I’ll share my learnings and reflections from Araling Panlipunan (AP).</p>
+<p>Through these lessons, I’ve gained a better understanding of how our economy works and the role of people, markets, and government in shaping it.</p>
+
+<div class="dropdown">
+<button class="dropbtn">Select a Lesson</button>
+<div class="dropdown-content">
+<a href="#" onclick="showLesson('lesson1')">Lesson 1 - Demand</a>
+<a href="#" onclick="showLesson('lesson2')">Lesson 2 - Supply</a>
+<a href="#" onclick="showLesson('lesson3')">Lesson 3 - Price Elasticity</a>
+<a href="#" onclick="showLesson('lesson4')">Lesson 4 - Market Equilibrium</a>
+<a href="#" onclick="showLesson('lesson5')">Lesson 5 - Iba't-ibang Estraktura ng Pamilihan</a>
+<a href="#" onclick="showLesson('lesson6')">Lesson 6 - Bahaging Ginagampanan ng Pamahalaan sa Regulasyon ng mga Gawaing Pangkabuhayan</a>
+</div>
+</div>
+
+<!-- LESSON CONTENT -->
+<div id="lesson1" class="lesson">
+<h3>Lesson 1 - Demand</h3>
+<p style="text-align:justify;">Ang demand ay tumutukoy sa kagustuhan at kakayahan ng mga mamimili na bumili ng produkto o serbisyo sa iba’t ibang presyo.
+<ul style="text-align:justify;">
+<li>Kapag bumababa ang presyo, tumataas ang demand (batas ng demand).</li>
+<li>Mga salik na nakaaapekto: kita, panlasa, dami ng mamimili, presyo ng kaugnay na produkto, at inaasahan sa hinaharap.</li>
+</ul>
+</p>
+<img src="Demand(1).jfif" alt="Lesson 1 Image 1" style="width:40%; border-radius:10px; margin:10px;">
+<img src="Demand(2).jfif" alt="Lesson 1 Image 2" style="width:40%; border-radius:10px; margin:10px;">
+</div>
+
+<div id="lesson2" class="lesson">
+<h3>Lesson 2 - Supply</h3>
+<p style="text-align:justify;">Ang supply ay ang kagustuhan at kakayahan ng mga prodyuser na magbenta ng produkto o serbisyo sa iba’t ibang presyo.
+<ul style="text-align:justify;">
+<li>Kapag tumataas ang presyo, mas handa ang mga nagbebenta na mag-supply ng mas marami (batas ng supply).
+<li>Mga salik na nakaaapekto: gastos sa produksyon, teknolohiya, bilang ng nagbebenta, at patakaran ng pamahalaan.
+</ul></p>
+<img src="Supply(1).jfif" alt="Lesson 2 Image 1" style="width:40%; border-radius:10px; margin:10px;">
+<img src="Supply(2).jfif" alt="Lesson 2 Image 2" style="width:40%; border-radius:10px; margin:10px;">
+</div>
+
+<div id="lesson3" class="lesson">
+<h3>Lesson 3 - Price Elasticity</h3>
+<p style="text-align:justify;">Ang price elasticity ay sumusukat kung gaano kalaki ang pagbabago ng demand o supply kapag nagbago ang presyo.
+<ul style="text-align:justify;">
+<li>Kapag malaki ang pagbabago → elastic</li>
+<li>Kapag kaunti lang ang pagbabago → inelastic</li>
+<li>Mahalaga ito upang malaman ng mga negosyo kung paano tutugon ang mga mamimili sa pagbabago ng presyo.</li>
+</ul>
+</p>
+<img src="Elasticity(1).jfif" alt="Lesson 3 Image 1" style="width:40%; border-radius:10px; margin:10px;">
+<img src="Elasticity(2).jfif" alt="Lesson 3 Image 2" style="width:40%; border-radius:10px; margin:10px;">
+</div>
+
+<div id="lesson4" class="lesson">
+<h3>Lesson 4 - Market Equilibrium</h3>
+<p style="text-align:justify;">Ang market equilibrium ay nangyayari kapag magkapantay ang demand at supply.
+<ul style="text-align:justify;">
+<li>Ang presyong ito ay tinatawag na presyo ng ekilibriyo.
+<li>Kapag mas mataas ang presyo → labis na suplay (surplus)
+<li>Kapag mas mababa ang presyo → kakulangan (shortage)
+</ul>
+</p>
+<img src="Equilibrium(1).jfif" alt="Lesson 4 Image 1" style="width:40%; border-radius:10px; margin:10px;">
+<img src="Equilibrium(2).jfif" alt="Lesson 4 Image 2" style="width:40%; border-radius:10px; margin:10px;">
+</div>
+
+<div id="lesson5" class="lesson">
+<h3>Lesson 5 - Iba't-ibang Estraktura ng Pamilihan</h3>
+<p style="text-align:justify;">May apat na pangunahing estruktura ng pamilihan:
+<br>1. <b>Perfect Competition</b> – maraming nagbebenta ng magkaparehong produkto.
+<br>2. <b>Monopoly</b> – iisang kompanya lamang ang nagbebenta ng produkto.
+<br>3. <b>Monopolistic Competition</b> – maraming nagbebenta ng magkaibang uri ng produkto.
+<br>4. <b>Oligopoly</b> – iilan lamang ang nagkokontrol ng pamilihan.
+<br>5. <b>Monopsonyo</b> - iilan ang prodyuser pero isa lamang ang namimili
+</p>
+<img src="Estraktura(1).jfif" alt="Lesson 5 Image 1" style="width:40%; border-radius:10px; margin:10px;">
+<img src="Estraktura(2).jfif" alt="Lesson 5 Image 2" style="width:40%; border-radius:10px; margin:10px;">
+</div>
+
+<div id="lesson6" class="lesson">
+<h3>Lesson 6 - Bahaging Ginagampanan ng Pamahalaan sa Regulasyon ng mga Gawaing Pangkabuhayan</h3>
+<p style="text-align:justify;">Ang pamahalaan ay may mahalagang tungkulin sa pagpapanatili ng kaayusan at katarungan sa ekonomiya.
+<ul style="text-align:justify;">
+<li>Nagpapataw ng kontrol sa presyo (price ceiling at price floor).</li>
+<li>Nangongolekta ng buwis para sa serbisyo publiko.</li>
+<li>Nagpapatupad ng mga batas laban sa pandaraya, mapanirang negosyo, at para sa kalikasan.</li>
+</ul></p>
+<img src="Price Floor.jfif" alt="Lesson 6 Image 1" style="width:40%; border-radius:10px; margin:10px;">
+<img src="Price Ceiling.jfif" alt="Lesson 6 Image 2" style="width:40%; border-radius:10px; margin:10px;">
+</div>
+
+<a href="index.html" class="btn">Back to Home</a>
+</section>
+</body>
+</html>

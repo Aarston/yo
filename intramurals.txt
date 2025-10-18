@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Intramurals</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: lightblue;
+  color: black;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: navy;
+  color: white;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  padding: 5px 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: white;
+  color: navy;
+}
+
+section {
+  padding: 30px;
+}
+
+h2 {
+  color: darkblue;
+}
+
+.event-container {
+  background: white;
+  margin: 30px auto;
+  width: 80%;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.event-images img {
+  width: 45%;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+video {
+  width: 60%;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+.reflection-box {
+  background: #f0f0f0;
+  color: black;
+  text-align: left;
+  width: 90%;
+  margin: 25px auto;
+  padding: 15px;
+  border-radius: 10px;
+  font-style: italic;
+}
+
+.btn {
+  display: inline-block;
+  background: red;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background: pink;
+  color: red;
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>My E-Portfolio</h1>
+  <nav>
+    <a href="aboutme.html">About Me</a>
+    <a href="ICT lessons.html">ICT</a>
+    <a href="AP lessons.html">AP</a>
+    <a href="Events.html">Events</a>
+  </nav>
+</header>
+
+<section>
+  <h2>Intramurals</h2>
+  <p>School Year 2025–2026</p>
+
+  <div class="event-container">
+    <h3>Intramurals</h3>
+
+    <div class="event-images">
+      <img src="Intramurals(1).jfif" alt="F">
+      <img src="Intramurals(2).jfif" alt="E">
+    </div>
+
+    <video controls>
+      <source src="IntramuralsVideo.mp4" type="video/mp4">
+    </video>
+
+    <div class="reflection-box">
+      <b>Reflection:</b>
+      <p>
+      1. Nalaman ko na magagaling at mahusay ang iba kong mga kaklase.<br>
+      2. Kaya ko mag-laro at magpaturo sa aking kapwa para mas maging athlethic ako.<br>
+      3. Ako ay naging cheerleader para sa aking mga kaklase na sumali.<br>
+      4. Maaari akong magpaturo at pag magaling na ako ituturo ko sa iba gamit ng teknik ng nagturo sa akin.<br>
+      5. Mahalaga ito dahil nakatutulong ito sa pakikisalamuha at pag-unlad ng ating pagka-Pilipino.
+      </p>
+    </div>
+
+    <a href="Events.html" class="btn">← Back to Events</a>
+  </div>
+</section>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Me</title>
+<style>
+body {font-family: Arial, sans-serif;background: lightblue;color: black;text-align: center;margin: 0;padding: 0;}
+header {background: navy;color: white;padding: 15px;}
+nav a {color: white;margin: 0 10px;padding: 5px 10px;text-decoration: none;}
+nav a:hover {background: white;color: navy;}
+section {padding: 30px;}
+h2 {color: darkblue;}
+.btn {display: inline-block;background: red;color: white;padding: 10px 20px;border-radius: 20px;text-decoration: none;}
+.btn:hover {background: pink;color: red;}
+
+/* --- Rectangle and content styles --- */
+.container {display: flex;flex-direction: column;align-items: center;gap: 20px;}
+.box {display: flex;align-items: center;width: 80%;background: white;border-radius: 10px;padding: 15px;box-shadow: 0 0 5px gray;}
+.box img, .box video {width: 200px;height: 120px;border-radius: 10px;margin-right: 15px;object-fit: cover;}
+.text {text-align: left;}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>My E-Portfolio</h1>
+  <nav>
+    <a href="aboutme.html">About Me</a>
+    <a href="ICT lessons.html">ICT</a>
+    <a href="AP lessons.html">AP</a>
+    <a href="Events.html">Events</a>
+  </nav>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>This page is all about me,Please do enjoy.</p>
+
+  <div class="container">
+    <!-- Box 1-->
+    <div class="box">
+      <img src="Myself.jfif" alt="Image 1">
+      <div class="text">
+        <h3>My Self</h3>
+        <p>My name is Rodelio M. Lacap Jr. and I was born in the year 2010, October 3 I dont have many hobbies and aside from reading books, in particular long novellas and sci-fi fantasies, my main hobby however is playing games and in particular with my friends</p>
+      </div>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="box">
+      <img src="My Family.jfif" alt="Image 2">
+      <div class="text">
+        <h3>My Family</h3>
+        <p>The image shows a picture of my parents from a few months ago. My mother is the one who works from outside and my father is house-husband, I have 4 other sibling 3 of which have jobs, my family is what can be considered as a middle-low class family we have debts but we still live on comfortably</p>
+      </div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="box">
+      <img src="My Friends.jfif" alt="Image 3">
+      <div class="text">
+        <h3>My Friends</h3>
+        <p>The two in the picture are whom I consider to be my best friends. Their names are Emmanuel F. Espares and Andjhay Vienne Mayor Camonayan respectively, Ej is a friend who I've been with ever since grade 1 and andjhay is more recent but is nonetheless treasured by me</p>
+      </div>
+    </div>
+
+    <!-- Box 4 -->
+    <div class="box">
+      <img src="My School.jfif" alt="Image 4">
+      <div class="text">
+        <h3>My School</h3>
+        <p>My school is Las Pinas National Science High School, one of the most prestigious institutions within the Philippines, and I am proud and happy to be here even after 3 years, though there are many lows there are just as many if not more highs that I've reached within this school alongside my friends</p>
+      </div>
+    </div>
+
+    <!-- Box 5 (Video) -->
+    <div class="box">
+      <video controls>
+        <source src="Video Of Me.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <div class="text">
+        <h3>My Short Video</h3>
+        <p>The video shown here is a short video done back in Grade 8 for a performance task in MAPEH. I remember that it had been done in panic because I was procrastinating until the last day of the deadline and because it had to be done outside while the sun was still there. So it was quite eventful, especially when my parents started shouting at me, but we dont talk about that.</p>
+      </div>
+    </div>
+  </div>
+
+  <br>
+  <a href="index.html" class="btn">Back to Home</a>
+</section>
+
+</body>
+</html>
+

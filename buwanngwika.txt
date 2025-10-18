@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Event Title Here</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: lightblue;
+  color: black;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: navy;
+  color: white;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  padding: 5px 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: white;
+  color: navy;
+}
+
+section {
+  padding: 30px;
+}
+
+h2 {
+  color: darkblue;
+}
+
+.event-container {
+  background: white;
+  margin: 30px auto;
+  width: 80%;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.event-images img {
+  width: 45%;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+video {
+  width: 60%;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+.reflection-box {
+  background: #f0f0f0;
+  color: black;
+  text-align: left;
+  width: 90%;
+  margin: 25px auto;
+  padding: 15px;
+  border-radius: 10px;
+  font-style: italic;
+}
+
+.btn {
+  display: inline-block;
+  background: red;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+  text-decoration: none;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background: pink;
+  color: red;
+}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>My E-Portfolio</h1>
+  <nav>
+    <a href="aboutme.html">About Me</a>
+    <a href="ICT lessons.html">ICT</a>
+    <a href="AP lessons.html">AP</a>
+    <a href="Events.html">Events</a>
+  </nav>
+</header>
+
+<section>
+  <h2>Event Title Here</h2>
+  <p>Event Year or Theme (e.g., 2025–2026)</p>
+
+  <div class="event-container">
+    <h3>Event Name Here</h3>
+
+    <div class="event-images">
+      <img src="BuwanNgWika.jfif" alt="Event Image 1">
+      <img src="BuwanNgWika.jfif" alt="Event Image 2">
+    </div>
+
+    <video controls>
+      <source src="BuwanNgWikaVideo" type="video/mp4">
+     
+    </video>
+
+    <div class="reflection-box">
+      <b>Reflection:</b>
+<p>1. Nalaman ko na importante ang wika at dapat ito irespeto<br>
+   2. Maaari ko mas ayusin ang aking vocabulary sa aking sariling wika para mas maayos ang aking mga conversation sa aking mga kapwa pilipino.<br>
+   3. I would say that I did actively participate, I simply supported others and parcipated by using my own language.<br>
+   4. Kaya ko tong itura sa iba gamit ng aking kakayahang mag communicate at ituro ko sa kanila gamit pag translate.<br>
+   5. Importante dahil para sa mga grado at dahil mas makaka sociolize sa kapwa natin at mas malaman pa sila.       
+        
+      </p>
+    </div>
+
+    <a href="Events.html" class="btn">← Back to Events</a>
+  </div>
+</section>
+</body>
+</html>
